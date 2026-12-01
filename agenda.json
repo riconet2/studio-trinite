@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T15:36:50Z",
-  "data_updated_at": "2026-11-28",
+  "generated_at": "2026-12-01T22:45:03Z",
+  "data_updated_at": "2026-11-30",
   "studio": {
     "name": "Studio La Trinité-sur-Mer",
     "lat": 47.585,
@@ -10,11 +10,11 @@
   "horizon_days": 270,
   "attribution": "Données : DATAtourisme et ses producteurs (offices de tourisme, communes, etc.)",
   "counts": {
-    "total": 395,
+    "total": 392,
     "by_proximity": {
-      "near": 367,
-      "immediate": 25,
-      "daytrip": 3
+      "near": 357,
+      "immediate": 31,
+      "daytrip": 4
     }
   },
   "events": [
@@ -145,42 +145,6 @@
       "last_update": "2026-11-19"
     },
     {
-      "id": "dt-c6cb4fbc9d",
-      "series_id": "dt-d8c7de08c4",
-      "title": "Apprendre à faire du vélo ou reprendre confiance, c’est possible à tout âge !",
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "location": "Place Hoche",
-      "city": "Quiberon",
-      "description": "Apprendre à faire du vélo ou reprendre confiance, c’est possible à tout âge ! L’association Lok An Holl lance une vélo-école pour adultes à Quiberon dès novembre 2026.",
-      "url": "https://lokanholl.org/",
-      "category": "plein_air",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 13.6,
-      "last_update": "2026-11-19"
-    },
-    {
-      "id": "dt-2a07badd4c",
-      "series_id": "dt-4b5e8a7aa4",
-      "title": "Concerts au Coota",
-      "start": "2026-11-01T22:00",
-      "end": "2026-11-30",
-      "location": "Bar Le Coota",
-      "city": "Erdeven",
-      "description": "Le Coota organise environs 120 concerts par an. C’est aussi comme tout bistrot, un lieu d’échanges et de rencontres... Le Coota met à votre disposition l'essentiel des instruments pour improviser ensemble et faire groover Kerhillio ! Programmation de Novembre",
-      "url": "http://www.lecoota.fr/",
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 10.3,
-      "last_update": "2026-11-19"
-    },
-    {
       "id": "dt-08a2ef6677",
       "series_id": "dt-fc1340e966",
       "title": "Visite et dégustation gratuite à la Conserverie la belle-iloise",
@@ -289,6 +253,24 @@
       "last_update": "2026-11-27"
     },
     {
+      "id": "dt-a02ed307b7",
+      "series_id": "dt-7c84e32c7c",
+      "title": "Concerts au Coota - Programme de Décembre 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "location": "Bar Le Coota",
+      "city": "Erdeven",
+      "description": "Le Coota organise environs 120 concerts par an. C’est aussi comme tout bistrot, un lieu d’échanges et de rencontres... Le Coota met à votre disposition l'essentiel des instruments pour improviser ensemble et faire groover Kerhillio",
+      "url": "http://www.lecoota.fr/",
+      "category": "musique",
+      "priority": 3,
+      "proximity": "near",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 10.3,
+      "last_update": "2026-11-30"
+    },
+    {
       "id": "dt-8fbf73563a",
       "series_id": "dt-2ad11373df",
       "title": "Atelier danse bretonne - Dañs Alre",
@@ -341,6 +323,24 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 9.7,
       "last_update": "2026-10-20"
+    },
+    {
+      "id": "dt-a4619f8891",
+      "series_id": "dt-66e7d29f18",
+      "title": "Boeuf musical",
+      "start": "2026-12-01T19:00",
+      "end": "2026-12-01T23:00",
+      "location": "10 Rue Brizeux",
+      "city": "Vannes",
+      "description": "Soirée Musicale Partie 1 Folk avec Laurencia Partie 2 musique tout style : Folk, rock, pop, jazz...",
+      "url": null,
+      "category": "musique",
+      "priority": 2,
+      "proximity": "daytrip",
+      "source": "DATAtourisme",
+      "source_name": "ADT 56",
+      "distance_km": 21.9,
+      "last_update": "2026-11-30"
     },
     {
       "id": "dt-06cc6f73b1",
@@ -505,24 +505,6 @@
       "last_update": "2026-11-19"
     },
     {
-      "id": "dt-6fbff86458",
-      "series_id": "dt-7399961c5b",
-      "title": "Vêpres chantées du Vendredi",
-      "start": "2026-12-04T17:30",
-      "end": null,
-      "location": "9 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne d'Auray s'illumine ! Participation musicale des Terminales de l’Ensemble Vocal. Gilles Gérard - Direction Michel Jézo - Orgue",
-      "url": "https://www.sainteanne-sanctuaire.com/?mode=agenda",
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.4,
-      "last_update": "2026-11-20"
-    },
-    {
       "id": "dt-8b1a64cbd5",
       "series_id": "dt-7dc6c0f5f0",
       "title": "Ciel de Moana",
@@ -682,7 +664,7 @@
       "source": "DATAtourisme",
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 9.7,
-      "last_update": "2026-11-21"
+      "last_update": "2026-11-30"
     },
     {
       "id": "dt-fb2c13958b",
@@ -883,24 +865,6 @@
       "last_update": "2026-11-19"
     },
     {
-      "id": "dt-b1db2536d2",
-      "series_id": "dt-9ca308c2d3",
-      "title": "Deuxième dimanche de l'Avent",
-      "start": "2026-12-06T09:30",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! 9h30 – Messe de la paroisse de Sainte-Anne-d'Auray. 10h30 - Messe en breton 11h - Messe des pèlerins Participation des élèves de l'école de bombarde Jean-Claude-Jégat (Noan Goupil, professeur ; Emmanuel Pottier, orgue)",
-      "url": null,
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-20"
-    },
-    {
       "id": "dt-1d267a1111",
       "series_id": "dt-a0b7e03ec6",
       "title": "Marché de Noël",
@@ -1079,42 +1043,6 @@
       "source_name": "ADT 56",
       "distance_km": 0.6,
       "last_update": "2026-01-05"
-    },
-    {
-      "id": "dt-0f775ee32f",
-      "series_id": "dt-70db9cbf80",
-      "title": "Solennité de l'immaculée Conception",
-      "start": "2026-12-08T11:00",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! Messe solennisée Celle de 18h est suivie d'une procession aux flambeaux vers le Chapelle de l'Immaculée.",
-      "url": null,
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-20"
-    },
-    {
-      "id": "dt-8333719fca",
-      "series_id": "dt-70db9cbf80",
-      "title": "Solennité de l'immaculée Conception",
-      "start": "2026-12-08T18:00",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! Messe solennisée Celle de 18h est suivie d'une procession aux flambeaux vers le Chapelle de l'Immaculée.",
-      "url": null,
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-20"
     },
     {
       "id": "dt-0e5a7b1a24",
@@ -1369,24 +1297,6 @@
       "last_update": "2026-11-19"
     },
     {
-      "id": "dt-8cf0ebe724",
-      "series_id": "dt-7399961c5b",
-      "title": "Vêpres chantées du Vendredi",
-      "start": "2026-12-11T17:30",
-      "end": null,
-      "location": "9 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne d'Auray s'illumine ! Participation musicale des Terminales de l’Ensemble Vocal. Gilles Gérard - Direction Michel Jézo - Orgue",
-      "url": "https://www.sainteanne-sanctuaire.com/?mode=agenda",
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.4,
-      "last_update": "2026-11-20"
-    },
-    {
       "id": "dt-0f2570aca2",
       "series_id": "dt-5487a287a4",
       "title": "Diffusion de l'opéra \" Platée\" - Soirée d'exception Micro-Folie Sainte-Anne-d'Auray",
@@ -1511,6 +1421,24 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 9.7,
       "last_update": "2026-11-21"
+    },
+    {
+      "id": "dt-d24826cb27",
+      "series_id": "dt-288136f8e8",
+      "title": "30e édition de notre exposition des Crèches Maritimes, l’extraordinaire noël des gens de mer  au Musée des Thoniers !",
+      "start": "2026-12-12T14:00",
+      "end": "2027-01-10T18:00",
+      "location": "3 Impasse Jean Bart",
+      "city": "Étel",
+      "description": "Cette année, le musée des Thoniers célèbre la 30e édition des crèches maritimes ! Pour cette édition anniversaire, embarquez pour un merveilleux voyage à travers une exposition de crèches venues d’ici et d’ailleurs, les créations de nos collections et les œuvres d’artisans et…",
+      "url": null,
+      "category": "culture",
+      "priority": 2,
+      "proximity": "near",
+      "source": "DATAtourisme",
+      "source_name": "ADT 56",
+      "distance_km": 15.8,
+      "last_update": "2026-11-30"
     },
     {
       "id": "dt-d3099c436c",
@@ -1745,24 +1673,6 @@
       "source_name": "OT DE CARNAC",
       "distance_km": 4.0,
       "last_update": "2026-11-19"
-    },
-    {
-      "id": "dt-6fc19e23ad",
-      "series_id": "dt-16b713b50b",
-      "title": "Troisième dimanche de l'Avent",
-      "start": "2026-12-13T11:00",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! 11h – Messe à la Basilique Participation musicale de la Camerata Sainte-Anne. Véronique Le Guen - Direction Emmanuel Pottier - Orgue.",
-      "url": null,
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-20"
     },
     {
       "id": "dt-1ef913733d",
@@ -2148,7 +2058,7 @@
       "title": "Vernissage à la Galerie Les Belles vues",
       "start": "2026-12-18T17:30",
       "end": null,
-      "location": "Galerie Les Belles vues",
+      "location": "34 Rue du Belzic",
       "city": "Auray",
       "description": "Nous avons le plaisir de vous inviter au Vernissage de Catherine Seznec à la Galerie les Belles Vues.",
       "url": "https://galerielesbellesvues.com/",
@@ -2159,24 +2069,6 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 9.6,
       "last_update": "2026-11-19"
-    },
-    {
-      "id": "dt-6f2d88e08b",
-      "series_id": "dt-b67dbf2717",
-      "title": "Vêpres chantées du Vendredi",
-      "start": "2026-12-18T17:30",
-      "end": null,
-      "location": "9 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne d'Auray s'illumine ! Participation musicale des Terminales de l’Ensemble Vocal. Jérôme Desprez - Direction Olivier de Brunville - Orgue",
-      "url": "https://www.sainteanne-sanctuaire.com/?mode=agenda",
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.4,
-      "last_update": "2026-11-20"
     },
     {
       "id": "dt-c3e359d2fe",
@@ -2503,24 +2395,6 @@
       "last_update": "2026-11-25"
     },
     {
-      "id": "dt-42536b50bc",
-      "series_id": "dt-5091e88783",
-      "title": "Retraite pour se préparer à Noël",
-      "start": "2026-12-20",
-      "end": "2026-12-22",
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! Des vêpres du dimanche 20 décembre (16h) aux vêpres du mardi 22 décembre (17h30), venez vous ressourcer et préparer la fête de Noël.",
-      "url": null,
-      "category": "musique",
-      "priority": 1,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-21"
-    },
-    {
       "id": "dt-d1b03f9602",
       "series_id": "dt-bff9d52198",
       "title": "Au village Féerique - Village Lego",
@@ -2572,24 +2446,6 @@
       "source": "DATAtourisme",
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 14.4,
-      "last_update": "2026-11-20"
-    },
-    {
-      "id": "dt-0643115a30",
-      "series_id": "dt-9b1bc4dfb8",
-      "title": "Messe du quatrième dimanche de l'Avent",
-      "start": "2026-12-20T11:00",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! 11h – Messe à la Basilique Participation musicale du Choeur Nicolazic (Jérôme Desprez, direction ; Mickaël Gaborieau, orgue)",
-      "url": null,
-      "category": "musique",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
       "last_update": "2026-11-20"
     },
     {
@@ -3205,6 +3061,42 @@
       "last_update": "2026-11-21"
     },
     {
+      "id": "dt-3fe9d49cc2",
+      "series_id": "dt-d3cf73fd74",
+      "title": "La pêche à pied",
+      "start": "2026-12-23T10:00",
+      "end": "2026-12-23T12:30",
+      "location": "Parking du Poulbert",
+      "city": "La Trinité-sur-Mer",
+      "description": "Les petits animaux du bord de mer, quel monde fascinant et fragile. Pour apprendre à les pêcher, il faut connaître leurs mœurs et leurs lieux de vie. Le but étant de préserver ces milieux, on peut prélever, mais juste ce qu'il faut.",
+      "url": "http://www.baiedequiberon.bzh/",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.2,
+      "last_update": "2026-11-30"
+    },
+    {
+      "id": "dt-48082e995e",
+      "series_id": "dt-4160b18b9e",
+      "title": "Sortie nature - A la découverte des délicieuses plantes sauvages hivernales",
+      "start": "2026-12-23T10:00",
+      "end": "2026-12-23T12:30",
+      "location": "Rue de Kerbihan",
+      "city": "La Trinité-sur-Mer",
+      "description": "Animé par Monsieur Franck Bugel C’est l’hiver, les plantes diminuent leur activité, elles concentrent leurs réserves. Beaucoup d'entre elles peuvent être consommées. Mais nous ne faisons pas attention.",
+      "url": "https://www.baiedequiberon.bzh/a-voir-a-faire/agenda?ville%5B0%5D=la-trinite-sur-mer",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.1,
+      "last_update": "2026-11-30"
+    },
+    {
       "id": "dt-e801b82e69",
       "series_id": "dt-acc537436b",
       "title": "Au village Féerique - Ludothèque éphémère",
@@ -3419,6 +3311,24 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 14.4,
       "last_update": "2026-11-20"
+    },
+    {
+      "id": "dt-304aac200a",
+      "series_id": "dt-5d73aff7d1",
+      "title": "Soirée astronomie",
+      "start": "2026-12-23T18:00",
+      "end": "2026-12-23T20:30",
+      "location": "Parking de la pointe de Kerbihan",
+      "city": "La Trinité-sur-Mer",
+      "description": "Partons à la découverte des étoiles et constellations Quelques planètes seront observées, ainsi que l'écoute des cris et chants des oiseaux. Activité maintenue même en cas de ciel couvert (balade nature dans les deux cas).",
+      "url": "http://www.baiedequiberon.bzh/",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.0,
+      "last_update": "2026-11-30"
     },
     {
       "id": "dt-acb44f09bd",
@@ -4123,6 +4033,42 @@
       "last_update": "2026-01-05"
     },
     {
+      "id": "dt-8d0c54827c",
+      "series_id": "dt-d3cf73fd74",
+      "title": "La pêche à pied",
+      "start": "2026-12-29T10:00",
+      "end": "2026-12-29T12:30",
+      "location": "Parking du Poulbert",
+      "city": "La Trinité-sur-Mer",
+      "description": "Les petits animaux du bord de mer, quel monde fascinant et fragile. Pour apprendre à les pêcher, il faut connaître leurs mœurs et leurs lieux de vie. Le but étant de préserver ces milieux, on peut prélever, mais juste ce qu'il faut.",
+      "url": "http://www.baiedequiberon.bzh/",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.2,
+      "last_update": "2026-11-30"
+    },
+    {
+      "id": "dt-81bab5ebf9",
+      "series_id": "dt-4160b18b9e",
+      "title": "Sortie nature - A la découverte des délicieuses plantes sauvages hivernales",
+      "start": "2026-12-29T10:00",
+      "end": "2026-12-29T12:30",
+      "location": "Rue de Kerbihan",
+      "city": "La Trinité-sur-Mer",
+      "description": "Animé par Monsieur Franck Bugel C’est l’hiver, les plantes diminuent leur activité, elles concentrent leurs réserves. Beaucoup d'entre elles peuvent être consommées. Mais nous ne faisons pas attention.",
+      "url": "https://www.baiedequiberon.bzh/a-voir-a-faire/agenda?ville%5B0%5D=la-trinite-sur-mer",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.1,
+      "last_update": "2026-11-30"
+    },
+    {
       "id": "dt-8c779ab603",
       "series_id": "dt-b7bdcbc4e5",
       "title": "La Préhistoire à travers les contes",
@@ -4229,6 +4175,24 @@
       "source_name": "OT DE CARNAC",
       "distance_km": 4.1,
       "last_update": "2026-11-27"
+    },
+    {
+      "id": "dt-e821c31fe1",
+      "series_id": "dt-5d73aff7d1",
+      "title": "Soirée astronomie",
+      "start": "2026-12-29T18:00",
+      "end": "2026-12-29T20:30",
+      "location": "Parking de la pointe de Kerbihan",
+      "city": "La Trinité-sur-Mer",
+      "description": "Partons à la découverte des étoiles et constellations Quelques planètes seront observées, ainsi que l'écoute des cris et chants des oiseaux. Activité maintenue même en cas de ciel couvert (balade nature dans les deux cas).",
+      "url": "http://www.baiedequiberon.bzh/",
+      "category": "plein_air",
+      "priority": 2,
+      "proximity": "immediate",
+      "source": "DATAtourisme",
+      "source_name": "Office de Tourisme de la Baie de Quiberon",
+      "distance_km": 1.0,
+      "last_update": "2026-11-30"
     },
     {
       "id": "dt-2bcc2d1044",
@@ -4499,24 +4463,6 @@
       "source_name": "OT DE CARNAC",
       "distance_km": 4.0,
       "last_update": "2026-11-19"
-    },
-    {
-      "id": "dt-22d5e17109",
-      "series_id": "dt-dfb2824607",
-      "title": "Messe du jour de l'an",
-      "start": "2027-01-01T11:00",
-      "end": null,
-      "location": "10 Rue de Vannes",
-      "city": "Sainte-Anne-d'Auray",
-      "description": "Sainte-Anne-d'Auray s'illumine ! 11h – Messe à la Basilique (fête de sainte Marie, mère de Dieu) Marche pour la paix organisée par Pax Christi et CCFD Terre Solidaire.",
-      "url": null,
-      "category": "marche",
-      "priority": 1,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.3,
-      "last_update": "2026-11-20"
     },
     {
       "id": "dt-c63751a781",
