@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T15:34:03Z",
+  "generated_at": "2026-12-08T15:35:52Z",
   "data_updated_at": "2026-12-05",
   "studio": {
     "name": "Studio La Trinité-sur-Mer",
@@ -10,9 +10,9 @@
   "horizon_days": 270,
   "attribution": "Données : DATAtourisme et ses producteurs (offices de tourisme, communes, etc.)",
   "counts": {
-    "total": 364,
+    "total": 363,
     "by_proximity": {
-      "near": 336,
+      "near": 335,
       "immediate": 25,
       "daytrip": 3
     }
@@ -269,24 +269,6 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 9.7,
       "last_update": "2026-11-30"
-    },
-    {
-      "id": "dt-d21f330f9c",
-      "series_id": "dt-cd44802d77",
-      "title": "Cycle d’ateliers cuisine végétarienne",
-      "start": "2026-12-07T18:30",
-      "end": "2026-12-07T21:00",
-      "location": "GAEC Graines de Saint Germain",
-      "city": "Erdeven",
-      "description": "Un cycle de 5 ateliers/cours de cuisine en soirée le lundi pour une assiette saine, savoureuse et économique! En tant que maraîchers, l'alimentation est au coeur de notre métier.",
-      "url": "http://www.saintgermainetcompagnie.fr/formations/",
-      "category": "gastronomie",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 14.1,
-      "last_update": "2026-10-20"
     },
     {
       "id": "dt-2263c9774f",
