@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T15:35:52Z",
+  "generated_at": "2026-12-09T17:58:53Z",
   "data_updated_at": "2026-12-05",
   "studio": {
     "name": "Studio La Trinité-sur-Mer",
@@ -10,10 +10,10 @@
   "horizon_days": 270,
   "attribution": "Données : DATAtourisme et ses producteurs (offices de tourisme, communes, etc.)",
   "counts": {
-    "total": 363,
+    "total": 361,
     "by_proximity": {
-      "near": 335,
-      "immediate": 25,
+      "near": 334,
+      "immediate": 24,
       "daytrip": 3
     }
   },
@@ -305,42 +305,6 @@
       "source_name": "Office de Tourisme de la Baie de Quiberon",
       "distance_km": 10.2,
       "last_update": "2026-09-30"
-    },
-    {
-      "id": "dt-999a0c038b",
-      "series_id": "dt-09b966ff66",
-      "title": "Marché hebdomadaire à La Trinité-sur-Mer",
-      "start": "2026-12-08T08:00",
-      "end": "2026-12-08T13:00",
-      "location": "Place du Voulien",
-      "city": "La Trinité-sur-Mer",
-      "description": "Le marché hebdomadaire se tient le mardi et le vendredi matin de 8h à 13h sur la place du Voulien.",
-      "url": null,
-      "category": "marche",
-      "priority": 1,
-      "proximity": "immediate",
-      "source": "DATAtourisme",
-      "source_name": "ADT 56",
-      "distance_km": 0.6,
-      "last_update": "2026-01-05"
-    },
-    {
-      "id": "dt-0e5a7b1a24",
-      "series_id": "dt-8d6fc8551b",
-      "title": "Cirque - théâtre sous yourte - Si c'est sûr c'est pas peut-être",
-      "start": "2026-12-08T20:30",
-      "end": "2026-12-08T21:30",
-      "location": "Rue du Four Mollet",
-      "city": "Auray",
-      "description": "Trois artistes, une yourte… et un joyeux chaos, qui déploie théâtre, musique, cirque et absurdités en tous genres ! Un spectacle sur “nos tambouilles intérieures” !",
-      "url": "https://athena-auray.mapado.com/event/793075-si-cest-sur-cest-pas-peut-etre",
-      "category": "spectacle",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 9.5,
-      "last_update": "2026-09-17"
     },
     {
       "id": "dt-40b79cdb15",
