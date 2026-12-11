@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T19:47:50Z",
+  "generated_at": "2026-12-11T20:59:10Z",
   "data_updated_at": "2026-12-08",
   "studio": {
     "name": "Studio La Trinité-sur-Mer",
@@ -10,9 +10,9 @@
   "horizon_days": 270,
   "attribution": "Données : DATAtourisme et ses producteurs (offices de tourisme, communes, etc.)",
   "counts": {
-    "total": 359,
+    "total": 357,
     "by_proximity": {
-      "near": 332,
+      "near": 330,
       "immediate": 24,
       "daytrip": 3
     }
@@ -289,42 +289,6 @@
       "last_update": "2026-09-29"
     },
     {
-      "id": "dt-a41e43693a",
-      "series_id": "dt-01656b3159",
-      "title": "Marché hebdomadaire à Crac'h",
-      "start": "2026-12-10T09:00",
-      "end": "2026-12-10T13:00",
-      "location": "Place de l'Eglise",
-      "city": "Crach",
-      "description": "Il se déroule tous les jeudis matin, autour de l'église de 9h à 13h.",
-      "url": null,
-      "category": "marche",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "ADT 56",
-      "distance_km": 4.0,
-      "last_update": "2026-01-05"
-    },
-    {
-      "id": "dt-d823ffc49b",
-      "series_id": "dt-75577b2a15",
-      "title": "Visites guidées - Les coulisses des archives",
-      "start": "2026-12-10T12:30",
-      "end": "2026-12-10T13:00",
-      "location": "Place du Golhérez",
-      "city": "Auray",
-      "description": "Il y a 250 ans... Benjamin Franklin à Auray Au gré d'un parcours au sein de l'Espace Athéna, découvrez l'envers du décor et les missions du service Archives et Patrimoine. Vous aurez l'occasion de découvrir une sélection de documents d'archives liés à Benjamin Franklin.",
-      "url": "https://www.auray.fr/culture-loisirs/archives-et-patrimoine/il-y-250-ans-benjamin-franklin-auray",
-      "category": "patrimoine",
-      "priority": 2,
-      "proximity": "near",
-      "source": "DATAtourisme",
-      "source_name": "Office de Tourisme de la Baie de Quiberon",
-      "distance_km": 9.4,
-      "last_update": "2026-10-20"
-    },
-    {
       "id": "dt-97d0b19c40",
       "series_id": "dt-6065681b3b",
       "title": "Exposition de Corinne Dreyfuss  » Dans mes livres, il y a… »",
@@ -528,7 +492,7 @@
       "title": "Au village Féerique - Village Lego",
       "start": "2026-12-12T10:00",
       "end": "2026-12-12T18:00",
-      "location": "Place de la République",
+      "location": "Le petit théâtre",
       "city": "Auray",
       "description": "Pour le plaisir des petits et grands. - 11h15/14h30/16h30 : Construction et défilé de chapeaux (inscriptions sur place 15 min avant le début de l'animation) - Animations jeux de société - Ateliers constructions libres DUPLO et LEGO - Boutique Vin chaud & goûter le dimanche 20…",
       "url": null,
@@ -798,7 +762,7 @@
       "title": "Au village Féerique - Village Lego",
       "start": "2026-12-13T10:00",
       "end": "2026-12-13T18:00",
-      "location": "Place de la République",
+      "location": "Le petit théâtre",
       "city": "Auray",
       "description": "Pour le plaisir des petits et grands. - 11h15/14h30/16h30 : Construction et défilé de chapeaux (inscriptions sur place 15 min avant le début de l'animation) - Animations jeux de société - Ateliers constructions libres DUPLO et LEGO - Boutique Vin chaud & goûter le dimanche 20…",
       "url": null,
@@ -1356,7 +1320,7 @@
       "title": "Au village Féerique - Village Lego",
       "start": "2026-12-19T10:00",
       "end": "2026-12-19T18:00",
-      "location": "Place de la République",
+      "location": "Le petit théâtre",
       "city": "Auray",
       "description": "Pour le plaisir des petits et grands. - 11h15/14h30/16h30 : Construction et défilé de chapeaux (inscriptions sur place 15 min avant le début de l'animation) - Animations jeux de société - Ateliers constructions libres DUPLO et LEGO - Boutique Vin chaud & goûter le dimanche 20…",
       "url": null,
@@ -1626,7 +1590,7 @@
       "title": "Au village Féerique - Village Lego",
       "start": "2026-12-20T10:00",
       "end": "2026-12-20T18:00",
-      "location": "Place de la République",
+      "location": "Le petit théâtre",
       "city": "Auray",
       "description": "Pour le plaisir des petits et grands. - 11h15/14h30/16h30 : Construction et défilé de chapeaux (inscriptions sur place 15 min avant le début de l'animation) - Animations jeux de société - Ateliers constructions libres DUPLO et LEGO - Boutique Vin chaud & goûter le dimanche 20…",
       "url": null,
